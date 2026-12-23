@@ -1,3 +1,4 @@
+// ---------- W04-P1: ตัวแปรและชนิดข้อมูล ----------
 console.log('Hello world')
 
 let score = 70
